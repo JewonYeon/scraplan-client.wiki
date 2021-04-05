@@ -36,9 +36,7 @@
 
 저녁 = 23:00 ~ 24:00 ⇒ 태스크 분배, 회고
 
-**회고 방식**
-
-4F 
+**회고 방식** : 4F 
 
 ### 5. 자기 관리
 
@@ -52,7 +50,7 @@
 
 레포 이름 : scraplan-client, 
 upstream : codestate/scraplan-client,
-origin : 본인 주소/scraplan-clinet
+origin : 본인 주소/scraplan-client
 
 > **case 1: 기능 구현**
 
