@@ -2,6 +2,7 @@
 <details>
 <summary>21.04.06</summary>
 <div markdown="1">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -102,6 +103,7 @@ TDD를 적용한다면 타입스크립트를 쓰는 것과 비슷한 효과를 �
 <details>
 <summary>21.04.07</summary>
 <div markdown="2">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -181,6 +183,7 @@ TDD를 적용한다면 타입스크립트를 쓰는 것과 비슷한 효과를 �
 <details>
 <summary>21.04.08</summary>
 <div markdown="3">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -325,6 +328,7 @@ TDD를 적용한다면 타입스크립트를 쓰는 것과 비슷한 효과를 �
 <details>
 <summary>21.04.10</summary>
 <div markdown="5">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -343,6 +347,7 @@ TDD를 적용한다면 타입스크립트를 쓰는 것과 비슷한 효과를 �
 <details>
 <summary>21.04.12</summary>
 <div markdown="7">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -481,6 +486,7 @@ TDD를 적용한다면 타입스크립트를 쓰는 것과 비슷한 효과를 �
 <details>
 <summary>21.04.13</summary>
 <div markdown="8">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -584,6 +590,7 @@ curation API 작성하기 ⇒ 완료
 <details>
 <summary>21.04.14</summary>
 <div markdown="9">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -683,6 +690,7 @@ curation API의 GET 요청에서 필터링할 수 있도록 작업할 예정
 <details>
 <summary>21.04.15</summary>
 <div markdown="10">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -781,6 +789,7 @@ curation API의 GET 요청에서 필터링할 수 있도록 작업할 예정
 <details>
 <summary>21.04.16</summary>
 <div markdown="11">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -874,6 +883,7 @@ ORM으로 sequelize를 쓰고 있는데 hook을 이용하면 적어도
 <details>
 <summary>21.04.18</summary>
 <div markdown="12">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -919,6 +929,7 @@ ORM으로 sequelize를 쓰고 있는데 hook을 이용하면 적어도
 <details>
 <summary>21.04.20</summary>
 <div markdown="14">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -996,6 +1007,7 @@ ORM으로 sequelize를 쓰고 있는데 hook을 이용하면 적어도
 <details>
 <summary>21.04.21</summary>
 <div markdown="15">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -1076,6 +1088,7 @@ react-redux 를 정말 오랜만에 다시 사용해보았다.
 <details>
 <summary>21.04.22</summary>
 <div markdown="16">
+
 ### 김주혜
 
 **Fact (사실)**
@@ -1151,6 +1164,7 @@ react-redux 를 정말 오랜만에 다시 사용해보았다.
 <details>
 <summary>21.04.23</summary>
 <div markdown="17">
+
 ### 김주혜
 
 **Fact (사실)**
