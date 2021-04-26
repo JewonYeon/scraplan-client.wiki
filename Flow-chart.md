@@ -6,7 +6,7 @@ https://miro.com/app/board/o9J_lM1k9As=/?moveToWidget=3074457356777478123&cot=14
 <br/>
 <br/>
 ### Full
-![Scraplan - Flow Chart(Front-End)](https://user-images.githubusercontent.com/73941966/116003875-1923f400-a63b-11eb-8b98-2b34a336f15d.jpg)
+![Scraplan - Flow Chart(Front-End)](https://user-images.githubusercontent.com/73941966/116099653-24345e00-a6e7-11eb-8bc6-61e8980baa82.jpg)
 <br/>
 <br/>
 <br/>
