@@ -1,4 +1,4 @@
-# Scraplan 서비스 소개
+
 
 ### **📍 Scrap  + Plan**
 
