@@ -1,5 +1,3 @@
-
-# 🔧 사용 스택 및 스택 아키텍처 
 <img width="800" alt="스크린샷 2021-03-25 오후 3 43 02" src="https://user-images.githubusercontent.com/74640917/115865253-0c54a400-a473-11eb-83a0-9cc0e516fcb6.png">
 
 <br />
