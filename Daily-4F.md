@@ -889,18 +889,6 @@ ORM으로 sequelize를 쓰고 있는데 hook을 이용하면 적어도
     - 레이아웃, css 적용
     - 스크롤 애니메이션 추가
 
-**Feeling (느낌)**
-
-- 
-
-**Finding (교훈)**
-
-- 
-
-**Future action(앞으로의 행동)** 
-
-- 
-
 **알게된 것**
 
 - 알게된것
@@ -1103,12 +1091,6 @@ react-redux 를 정말 오랜만에 다시 사용해보았다.
 - 오늘밤까지는 이슈카드에 있는 것들을 마무리 짓고 내일부터는 발표준비에도 신경을 써야겠다.
 - 주말에는 메인페이지나 UX적인 측면에서 좀더 손봐야할 것 같다.
 
-**알게된 것**
-
-- 알게된것
-
-    [https://medium.com/@shanplourde/react-hooks-rendered-more-hooks-than-during-the-previous-render-d2c026d7cca3](https://medium.com/@shanplourde/react-hooks-rendered-more-hooks-than-during-the-previous-render-d2c026d7cca3)
-
 ### 연제원
 
 **Fact (사실)**
@@ -1148,44 +1130,8 @@ react-redux 를 정말 오랜만에 다시 사용해보았다.
 - 아직 상태관련해서 크게 수정한 것은 없지만 분석을 하면서 공부했던 것을 기억해보니
 대략 어떤 흐름으로 돌아가는지 보이는 것이 느껴졌다.
 
-**Finding (교훈)**
-
-- 
-
 **Future action(앞으로의 행동)** 
 
 - 풀스택 개발 프로젝트 진행해보기. - 백엔드에 node.js를 사용하고 있으니 언어를 새로 배워야하는 부담은 없기에 도전해볼 만한 것 같다.
-</div>
-</details>
-
-<details>
-<summary>21.04.23</summary>
-<div markdown="17">
-
-### 김주혜
-
-**Fact (사실)**
-
-- 
-
-**Feeling (느낌)**
-
-- 
-
-**Finding (교훈)**
-
-- 
-
-**Future action(앞으로의 행동)** 
-
-- 
-
-**알게된 것**
-
-- 알게된것
-
-    HTML태그에 useRef쓸때
-
-    [https://github.com/DefinitelyTyped/DefinitelyTyped/issues/35572](https://github.com/DefinitelyTyped/DefinitelyTyped/issues/35572)
 </div>
 </details>
